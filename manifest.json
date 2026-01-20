@@ -1,0 +1,10 @@
+{
+  "name": "গণিত জাদুকর",
+  "short_name": "MathWizard",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#667eea",
+  "theme_color": "#6c5ce7",
+  "orientation": "portrait",
+  "description": "বাচ্চাদের জন্য একটি মজার বাংলা গণিত গেম।"
+}
